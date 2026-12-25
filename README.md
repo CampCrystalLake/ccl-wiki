@@ -7,8 +7,6 @@ Source for the [Camp Crystal Lake](https://campcrystallake.xyz) documentation si
 [![MkDocs](https://img.shields.io/badge/built%20with-mkdocs--material-526cfe)](https://squidfunk.github.io/mkdocs-material/)
 [![Deploy](https://github.com/CampCrystalLake/ccl-wiki/actions/workflows/deploy.yml/badge.svg)](https://github.com/CampCrystalLake/ccl-wiki/actions/workflows/deploy.yml)
 
-Licensed under MIT.
-
 ## About
 
 Friday the 13th: The Game shut down its official servers in 2024, taking the game offline on every platform. Other community servers exist on PC, but nothing proper on PlayStation -- until [Camp Crystal Lake](https://discord.gg/dn4pacGHe3) went live on January 25, 2026 as the first real PSN revival, built on top of years of community protocol work.
